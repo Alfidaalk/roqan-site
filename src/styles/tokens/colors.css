@@ -1,0 +1,31 @@
+:root {
+  --color-peacock: #10302A;
+  --color-cotton: #FFFFFF;
+  --color-mist: #F1ECE2;
+  --color-rose: #CBAA8B;
+  --color-peacock-deep: #0B2420;
+  --color-blush: #DED5C4;
+  --color-honeydew: #D1E0D6;
+  --color-sage: #6B796A;
+  --color-sage-40: rgba(107, 121, 106, 0.40);
+  --color-sage-20: rgba(107, 121, 106, 0.20);
+
+  --bg-page: var(--color-cotton);
+  --bg-alt: var(--color-mist);
+  --bg-card: var(--color-cotton);
+  --bg-card-alt: var(--color-blush);
+  --bg-footer: var(--color-peacock-deep);
+  --bg-brand: var(--color-peacock);
+
+  --text-heading: var(--color-peacock);
+  --text-body: var(--color-peacock-deep);
+  --text-muted: var(--color-sage);
+  --text-on-brand: var(--color-cotton);
+
+  --accent: var(--color-rose);
+  --success-bg: var(--color-honeydew);
+
+  --border-subtle: var(--color-mist);
+  --border-input: var(--color-sage-40);
+  --border-strong: var(--color-peacock);
+}

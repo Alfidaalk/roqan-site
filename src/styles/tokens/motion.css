@@ -1,0 +1,5 @@
+:root {
+  --transition-base: 200ms ease-out;
+  --transition-fade: 300ms ease-out;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
